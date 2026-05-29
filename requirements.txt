@@ -1,0 +1,53 @@
+# CampusFlow Dependencies
+# =======================
+# This project uses Node.js. Install dependencies via npm (not pip).
+# Backend and frontend have separate package.json files.
+
+# --- Backend Dependencies (cd backend && npm install) ---
+express
+cors
+dotenv
+mysql2
+jsonwebtoken
+bcryptjs
+nodemailer
+node-cron
+qrcode
+nodemon
+
+# --- Frontend Dependencies (cd frontend && npm install) ---
+react
+react-dom
+react-router-dom
+axios
+framer-motion
+lucide-react
+recharts
+react-hot-toast
+html5-qrcode
+class-variance-authority
+clsx
+tailwind-merge
+three
+
+# --- Frontend Dev Dependencies ---
+typescript
+vite
+@vitejs/plugin-react
+tailwindcss
+postcss
+autoprefixer
+eslint
+@eslint/js
+@types/react
+@types/react-dom
+@types/three
+eslint-plugin-react-hooks
+eslint-plugin-react-refresh
+@tailwindcss/postcss
+globals
+
+# --- Radix UI Components ---
+@radix-ui/react-checkbox
+@radix-ui/react-label
+@radix-ui/react-slot
